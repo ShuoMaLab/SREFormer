@@ -1,15 +1,15 @@
 # wandb parameters
-project: segfmr3d
+project: SREFormer
 wandb_parameters:
   mode: "disabled"  # set this to "online" if you want to log to wandb
   entity: pcvlab
   group: brats2017
-  name: ours_brats2017_agent_stage34_register_bs2_dim256
+  name: SREFormer_brats2017_agent_stage34_register_bs2_dim256
   resume: False
   tags: ["pcvlab", "dice", "b0_model", "adamw", "paper_close"]
 
 # model parameters
-model_name: segformer3d
+model_name: SREFormer
 model_parameters:
   in_channels: 4
   sr_ratios: [4, 2, 1, 1]
@@ -95,7 +95,7 @@ dataset_parameters:
   train_dataloader_args:
     batch_size: 2
     shuffle: True
-    num_workers: 4
+    num_workers: 1
     drop_last: True
 
   val_dataloader_args:
