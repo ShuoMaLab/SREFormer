@@ -8,7 +8,7 @@ This is the official reproducibility repository for **"SREFormer: Selective Repr
 ## Overall Framework
 
 <p align="center">
-  <img src="assets/allframe.svg" alt="SREFormer overall framework" width="95%">
+  <img src="assets/framework-1218.png" alt="SREFormer overall framework" width="95%">
 </p>
 
 <details>
