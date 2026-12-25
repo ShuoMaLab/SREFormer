@@ -92,7 +92,7 @@ If you find this repository useful, please cite our paper after publication:
 ```bibtex
 @article{sreformer2026,
   title   = {SREFormer: Selective Representation Enhancement for Lightweight 3D Medical Image Segmentation},
-  author  = {Author One and Author Two and Author Three},
+  author  = {Rui Wang and Shuo Ma and Guibin Chen and Lili Guo},
   journal = {Computerized Medical Imaging and Graphics},
   year    = {2026},
   note    = {Under review}
