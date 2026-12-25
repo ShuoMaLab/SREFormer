@@ -65,7 +65,7 @@ The experiments are organized around three public 3D medical segmentation datase
 
 | Dataset | Task | Classes |
 | --- | --- | --- |
-| **MSD-Brain** | Brain tumor segmentation | WT, TC, ET |
+| **MSD&#8209;Brain** | Brain tumor segmentation | WT, TC, ET |
 | **ACDC** | Cardiac MRI segmentation | RV, MYO, LV |
 | **Synapse** | Multi-organ abdominal CT segmentation | Aorta, liver, left kidney, right kidney, gallbladder, pancreas, spleen, stomach |
 
