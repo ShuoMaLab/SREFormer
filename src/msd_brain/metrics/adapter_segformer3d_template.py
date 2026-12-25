@@ -3,7 +3,7 @@
 """Adapter template for SegFormer3D baseline/ours.
 
 Usually only MODEL FACTORY section needs adjustment. The benchmark core calls
-build_model(args). Keep this file beside benchmark_brats2017_models.py.
+build_model(args). Keep this file beside benchmark_msd_brain_models.py.
 """
 
 from __future__ import annotations

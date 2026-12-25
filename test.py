@@ -16,8 +16,8 @@ def infer_dataset(config: str | None, dataset: str | None) -> str:
         return dataset.lower()
     if config:
         name = Path(config).stem.lower()
-        if "brats" in name:
-            return "brats2017"
+        if "msd_brain" in name.replace("-", "_"):
+            return "msd_brain"
         if "acdc" in name:
             return "acdc"
         if "synapse" in name:
@@ -27,13 +27,13 @@ def infer_dataset(config: str | None, dataset: str | None) -> str:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate SREFormer")
-    parser.add_argument("--dataset", choices=["brats2017", "synapse", "acdc"], default=None)
+    parser.add_argument("--dataset", choices=["msd_brain", "synapse", "acdc"], default=None)
     parser.add_argument("--config", default=None)
     args, extra = parser.parse_known_args()
 
     dataset = infer_dataset(args.config, args.dataset)
-    if dataset == "brats2017":
-        print("BraTS2017 standalone evaluation will be released with the cleaned checkpoint package.")
+    if dataset == "msd_brain":
+        print("MSD-Brain standalone evaluation will be released with the cleaned checkpoint package.")
         return
 
     target = ROOT / "src" / "synapse" / "validate_ours_synapse8_best.py"

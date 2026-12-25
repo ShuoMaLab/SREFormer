@@ -3,8 +3,8 @@ project: SREFormer
 wandb_parameters:
   mode: "disabled"  # set this to "online" if you want to log to wandb
   entity: pcvlab
-  group: brats2017
-  name: SREFormer_brats2017_agent_stage34_register_bs2_dim256
+  group: msd_brain
+  name: SREFormer_msd_brain_agent_stage34_register_bs2_dim256
   resume: False
   tags: ["pcvlab", "dice", "b0_model", "adamw", "paper_close"]
 
@@ -80,15 +80,15 @@ training_parameters:
 
 # dataset args
 dataset_parameters:
-  dataset_type: "brats2017_seg"
+  dataset_type: "msd_brain_seg"
 
   train_dataset_args:
-    root: "../data/brats2017_seg"
+    root: "../data/msd_brain_seg"
     train: True
     fold_id: null
 
   val_dataset_args:
-    root: "../data/brats2017_seg"
+    root: "../data/msd_brain_seg"
     train: False
     fold_id: null
 

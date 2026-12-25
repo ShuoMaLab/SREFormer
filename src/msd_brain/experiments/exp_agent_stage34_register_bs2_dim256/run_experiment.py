@@ -1,4 +1,4 @@
-"""Compatibility entry for the BraTS2017 experiment configuration."""
+"""Compatibility entry for the MSD-Brain experiment configuration."""
 
 from pathlib import Path
 import runpy

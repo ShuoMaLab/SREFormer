@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 r"""
-Unified benchmark for 3-D BraTS2017 segmentation models.
+Unified benchmark for 3-D MSD-Brain segmentation models.
 
 Metrics:
   1) Parameters (M)
@@ -10,7 +10,7 @@ Metrics:
   4) Training time per epoch (s/epoch)
   5) Peak GPU memory during training and inference (GiB, max_memory_allocated)
 
-The benchmark uses one shared BraTS2017 data pipeline for every model. Model-specific
+The benchmark uses one shared MSD-Brain data pipeline for every model. Model-specific
 code is isolated in an adapter Python file supplied through --adapter.
 
 Adapter contract:
@@ -23,16 +23,16 @@ Optional:
   def predict(model, x, args) -> torch.Tensor
 
 Example:
-  python benchmark_brats2017_models.py \
+  python benchmark_msd_brain_models.py \
       --adapter .\adapter_segformer3d.py \
       --model_name Ours \
       --project_root <SREFORMER_BRATS_ROOT> \
       --arch_file <SREFORMER_BRATS_ROOT>\architectures\segformer3d_stage34_register_bs2.py \
-      --config <SREFORMER_BRATS_ROOT>\experiments\brats_2017\exp_agent_stage34_register_bs2\config.yaml \
-      --checkpoint <SREFORMER_BRATS_ROOT>\experiments\brats_2017\stage34_register_metric_snapshot_20260712_140454\stage34_register_checkpoint_best.pth \
-      --data_root <BRATS2017_DATA_ROOT>\BraTS2017_Training_Data \
+      --config <SREFORMER_BRATS_ROOT>\experiments\msd_brain\exp_agent_stage34_register_bs2\config.yaml \
+      --checkpoint <SREFORMER_BRATS_ROOT>\experiments\msd_brain\stage34_register_metric_snapshot_20260712_140454\stage34_register_checkpoint_best.pth \
+      --data_root <MSD_BRAIN_DATA_ROOT>\MSD-Brain_Training_Data \
       --roi_size 128 128 128 --batch_size 1 --sliding_window \
-      --output_csv .\brats2017_efficiency.csv
+      --output_csv .\msd_brain_efficiency.csv
 """
 
 from __future__ import annotations
@@ -690,7 +690,7 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--infer_warmup_volumes", type=int, default=2)
     p.add_argument("--infer_volumes", type=int, default=20)
 
-    p.add_argument("--output_csv", default="brats2017_efficiency.csv")
+    p.add_argument("--output_csv", default="msd_brain_efficiency.csv")
     return p.parse_args()
 
 

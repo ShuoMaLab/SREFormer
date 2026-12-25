@@ -4,7 +4,7 @@ This directory documents the dataset organization used by SREFormer.
 
 | Dataset | Task | Classes | Download Link |
 | --- | --- | --- | --- |
-| BraTS2017 | Brain tumor segmentation | WT, TC, ET | [BraTS2017 Google Drive](https://drive.google.com/file/d/1LMrJRpcMjhsAT6tbstgB1GTdZBk5yKU8/view) |
+| MSD&#8209;Brain | Brain tumor segmentation | WT, TC, ET | [Medical Segmentation Decathlon](https://registry.opendata.aws/msd/) |
 | ACDC | Cardiac MRI segmentation | RV, MYO, LV | [ACDC Challenge](https://www.creatis.insa-lyon.fr/Challenge/acdc/databases.html) |
 | Synapse | Multi-organ abdominal CT segmentation | Aorta, liver, left kidney, right kidney, gallbladder, pancreas, spleen, stomach | [Synapse BTCV](https://www.synapse.org/Synapse:syn3193805/wiki/89480) |
 
@@ -14,14 +14,16 @@ shown below.
 
 ## Dataset Directory Structure
 
+For MSD-Brain, prepare the case files and split CSVs required by the [dataset loader](../src/msd_brain/dataloaders/msd_brain_seg.py) before training.
+
 ```text
-data/brats2017_seg/
-├── brats2017_raw_data/
+data/msd_brain_seg/
+├── msd_brain_raw_data/
 │   └── train/
 │       ├── imageTr/
 │       ├── labelsTr/
 │       └── imageTs/
-└── BraTS2017_Training_Data/
+└── MSD-Brain_Training_Data/
 ```
 
 ```text

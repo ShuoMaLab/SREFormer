@@ -4,7 +4,7 @@ import random
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / "src" / "brats2017"))
+sys.path.insert(0, str(ROOT / "src" / "msd_brain"))
 
 import yaml
 import torch
@@ -238,7 +238,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--config",
         type=str,
-        default="./experiments/brats_2017/exp_agent_stage34_register_bs2/config.yaml",
+        default="./experiments/msd_brain/exp_agent_stage34_register_bs2/config.yaml",
         help="path to yaml config file",
     )
     args = parser.parse_args()

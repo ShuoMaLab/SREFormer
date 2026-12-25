@@ -1,0 +1,12 @@
+experiment:
+  name: sreformer_msd_brain
+
+data:
+  dataset: MSD-Brain
+  root: data/msd_brain_seg
+  num_classes: 3
+  in_channels: 4
+  input_size: [128, 128, 128]
+
+evaluation:
+  checkpoint: checkpoints/msd_brain_best.pth

@@ -19,6 +19,6 @@ authors = [
 [tool.setuptools.packages.find]
 where = ["src"]
 include = [
-  "brats2017*",
+  "msd_brain*",
   "synapse*"
 ]
