@@ -6,9 +6,9 @@ from typing import Optional, Dict, Any
 import warnings
 
 
-class Brats2017Task1Dataset(Dataset):
+class MSDBrainTask1Dataset(Dataset):
     """
-    BraTS2017 segmentation dataset.
+    MSD-Brain segmentation dataset.
     CSV columns:
         - data_path
         - case_name
@@ -66,7 +66,7 @@ class Brats2017Task1Dataset(Dataset):
 
         # 尝试 3：只取最后一级 case 名，拼到标准目录
         case_dir = os.path.basename(os.path.normpath(data_path))
-        fallback = os.path.join(self.root_dir, "BraTS2017_Training_Data", case_dir)
+        fallback = os.path.join(self.root_dir, "MSD-Brain_Training_Data", case_dir)
         if os.path.exists(fallback):
             return fallback
 

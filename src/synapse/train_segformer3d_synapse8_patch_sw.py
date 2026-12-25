@@ -12,7 +12,7 @@ from torch import nn
 from torch.utils.data import Dataset, DataLoader
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "src" / "brats2017"))
+sys.path.insert(0, str(ROOT / "src" / "msd_brain"))
 
 from architectures.build_architecture import build_architecture
 

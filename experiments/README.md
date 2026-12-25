@@ -6,7 +6,7 @@ Current layout:
 
 ```text
 experiments/
-└── brats_2017/
+└── msd_brain/
     └── exp_agent_stage34_register_bs2/
         └── config.yaml
 ```

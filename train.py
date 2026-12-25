@@ -16,26 +16,26 @@ def infer_dataset(config: str | None, dataset: str | None) -> str:
         return dataset.lower()
     if config:
         name = Path(config).stem.lower()
-        if "brats" in name:
-            return "brats2017"
+        if "msd_brain" in name.replace("-", "_"):
+            return "msd_brain"
         if "acdc" in name:
             return "acdc"
         if "synapse" in name:
             return "synapse"
-    return "brats2017"
+    return "msd_brain"
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train SREFormer")
-    parser.add_argument("--dataset", choices=["brats2017", "synapse", "acdc"], default=None)
+    parser.add_argument("--dataset", choices=["msd_brain", "synapse", "acdc"], default=None)
     parser.add_argument("--config", default=None)
     args, extra = parser.parse_known_args()
 
     dataset = infer_dataset(args.config, args.dataset)
 
-    if dataset == "brats2017":
+    if dataset == "msd_brain":
         target = ROOT / "run_experiment.py"
-        config = args.config or "./experiments/brats_2017/exp_agent_stage34_register_bs2/config.yaml"
+        config = args.config or "./experiments/msd_brain/exp_agent_stage34_register_bs2/config.yaml"
         sys.argv = [str(target), "--config", config, *extra]
         runpy.run_path(str(target), run_name="__main__")
         return

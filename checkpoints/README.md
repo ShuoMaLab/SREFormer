@@ -6,7 +6,7 @@ Expected release layout:
 
 ```text
 checkpoints/
-├── brats2017_best.pth
+├── msd_brain_best.pth
 ├── acdc_best.pth
 └── synapse_best.pth
 ```

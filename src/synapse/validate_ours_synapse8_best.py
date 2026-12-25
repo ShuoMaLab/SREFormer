@@ -13,7 +13,7 @@ import torch
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, str(ROOT / "src" / "brats2017"))
+sys.path.insert(0, str(ROOT / "src" / "msd_brain"))
 
 import train_segformer3d_synapse8_patch_sw as base
 from train_ours_synapse8_patch_sw import build_model
